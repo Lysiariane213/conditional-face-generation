@@ -1,0 +1,13 @@
+# Install a matched torch/torchvision pair for your platform first (see README).
+torch>=2.7.0
+torchvision>=0.22.0
+numpy>=1.26
+pandas>=2.2
+pillow>=10.3
+tqdm>=4.66
+matplotlib>=3.8
+tensorboard>=2.16
+torchmetrics[image]>=1.4
+# FID and Inception Score use TorchMetrics' torch-fidelity backend.
+torch-fidelity>=0.3.0
+gradio>=4.44

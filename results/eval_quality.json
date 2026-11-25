@@ -1,0 +1,43 @@
+{
+  "configuration": {
+    "checkpoints": [
+      "checkpoints/stylegan/v1/step_0078125.pt",
+      "checkpoints/cgan/baseline/step_0038000.pt"
+    ],
+    "cache_dir": "data/cache",
+    "split": "train",
+    "res": 128,
+    "batch_size": 64,
+    "num_is": 10000,
+    "pairs_per_condition": 32,
+    "truncation_psi": 1.0,
+    "seed": 0,
+    "out": "results/eval_quality.json"
+  },
+  "reel": {
+    "inception_score": 3.9811763763427734,
+    "inception_score_ecart": 0.1591029018163681,
+    "diversite_lpips": 0.484396755695343,
+    "paires": 2240
+  },
+  "resultats": [
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0078125.pt",
+      "modele": "stylegan",
+      "pas": 78125,
+      "inception_score": 3.562856435775757,
+      "inception_score_ecart": 0.12675246596336365,
+      "diversite_lpips": 0.4642084538936615,
+      "diversite_relative": 0.9583227972435497
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0038000.pt",
+      "modele": "cgan",
+      "pas": 38000,
+      "inception_score": 3.1627228260040283,
+      "inception_score_ecart": 0.08354035019874573,
+      "diversite_lpips": 0.46071484684944153,
+      "diversite_relative": 0.9511105130918837
+    }
+  ]
+}

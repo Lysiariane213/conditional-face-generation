@@ -1,0 +1,120 @@
+{
+  "configuration": {
+    "checkpoints": [
+      "checkpoints/stylegan/v1/step_0078125.pt",
+      "checkpoints/cgan/baseline/step_0038000.pt",
+      "checkpoints/cgan/baseline/step_0041144.pt"
+    ],
+    "cache_dir": "data/cache",
+    "split": "train",
+    "res": 128,
+    "batch_size": 128,
+    "num_fid": 50000,
+    "num_per_combo": 100,
+    "num_real": 0,
+    "truncation_psi": 1.0,
+    "accuracy_psi": 1.0,
+    "classifier": "checkpoints/classifier/attributes.pt",
+    "skip_fid": false,
+    "skip_accuracy": false,
+    "seed": 0,
+    "out": "results/eval_final_fid50k.json"
+  },
+  "juge_sur_reel": {
+    "age": 0.5582716049382717,
+    "gender": 0.9543209876543209,
+    "race": 0.6703703703703704
+  },
+  "resultats": [
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0078125.pt",
+      "modele": "stylegan",
+      "pas": 78125,
+      "kimg": 2500.0,
+      "fid": 9.073915481567383,
+      "precision": {
+        "total": 7000,
+        "age": 0.45585714285714285,
+        "gender": 0.9127142857142857,
+        "race": 0.5917142857142857,
+        "exact": 0.24942857142857142,
+        "par_origine": {
+          "White": 0.585,
+          "Black": 0.765,
+          "Latino_Hispanic": 0.559,
+          "East Asian": 0.594,
+          "Southeast Asian": 0.555,
+          "Indian": 0.664,
+          "Middle Eastern": 0.42
+        },
+        "par_age": {
+          "0": 0.6271428571428571,
+          "1": 0.38785714285714284,
+          "2": 0.3985714285714286,
+          "3": 0.42642857142857143,
+          "4": 0.4392857142857143
+        }
+      }
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0038000.pt",
+      "modele": "cgan",
+      "pas": 38000,
+      "kimg": 2432.0,
+      "fid": 37.37708282470703,
+      "precision": {
+        "total": 7000,
+        "age": 0.3852857142857143,
+        "gender": 0.8914285714285715,
+        "race": 0.4644285714285714,
+        "exact": 0.17085714285714285,
+        "par_origine": {
+          "White": 0.507,
+          "Black": 0.733,
+          "Latino_Hispanic": 0.468,
+          "East Asian": 0.394,
+          "Southeast Asian": 0.461,
+          "Indian": 0.414,
+          "Middle Eastern": 0.274
+        },
+        "par_age": {
+          "0": 0.44,
+          "1": 0.47,
+          "2": 0.3578571428571429,
+          "3": 0.30214285714285716,
+          "4": 0.35642857142857143
+        }
+      }
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0041144.pt",
+      "modele": "cgan",
+      "pas": 41144,
+      "kimg": 2633.216,
+      "fid": 37.71879196166992,
+      "precision": {
+        "total": 7000,
+        "age": 0.383,
+        "gender": 0.8814285714285715,
+        "race": 0.44242857142857145,
+        "exact": 0.15871428571428572,
+        "par_origine": {
+          "White": 0.51,
+          "Black": 0.723,
+          "Latino_Hispanic": 0.407,
+          "East Asian": 0.318,
+          "Southeast Asian": 0.374,
+          "Indian": 0.492,
+          "Middle Eastern": 0.273
+        },
+        "par_age": {
+          "0": 0.35285714285714287,
+          "1": 0.4542857142857143,
+          "2": 0.4042857142857143,
+          "3": 0.365,
+          "4": 0.3385714285714286
+        }
+      }
+    }
+  ]
+}

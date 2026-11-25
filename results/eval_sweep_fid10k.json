@@ -1,0 +1,205 @@
+{
+  "configuration": {
+    "checkpoints": [
+      "checkpoints/stylegan/v1/*.pt",
+      "checkpoints/cgan/baseline/*.pt"
+    ],
+    "cache_dir": "data/cache",
+    "split": "train",
+    "res": 128,
+    "batch_size": 128,
+    "num_fid": 10000,
+    "num_per_combo": 100,
+    "num_real": 0,
+    "truncation_psi": 1.0,
+    "accuracy_psi": 0.7,
+    "classifier": "checkpoints/classifier/attributes.pt",
+    "skip_fid": false,
+    "skip_accuracy": true,
+    "seed": 0,
+    "out": "results/eval_sweep_fid10k.json"
+  },
+  "juge_sur_reel": {},
+  "resultats": [
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0005000.pt",
+      "modele": "stylegan",
+      "pas": 5000,
+      "fid": 65.14739990234375
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0010000.pt",
+      "modele": "stylegan",
+      "pas": 10000,
+      "fid": 39.318870544433594
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0015000.pt",
+      "modele": "stylegan",
+      "pas": 15000,
+      "fid": 25.73276710510254
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0020000.pt",
+      "modele": "stylegan",
+      "pas": 20000,
+      "fid": 21.073762893676758
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0025000.pt",
+      "modele": "stylegan",
+      "pas": 25000,
+      "fid": 18.213300704956055
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0030000.pt",
+      "modele": "stylegan",
+      "pas": 30000,
+      "fid": 16.63003921508789
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0035000.pt",
+      "modele": "stylegan",
+      "pas": 35000,
+      "fid": 14.999312400817871
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0040000.pt",
+      "modele": "stylegan",
+      "pas": 40000,
+      "fid": 13.712553977966309
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0045000.pt",
+      "modele": "stylegan",
+      "pas": 45000,
+      "fid": 13.7258882522583
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0050000.pt",
+      "modele": "stylegan",
+      "pas": 50000,
+      "fid": 12.813299179077148
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0055000.pt",
+      "modele": "stylegan",
+      "pas": 55000,
+      "fid": 12.41103458404541
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0060000.pt",
+      "modele": "stylegan",
+      "pas": 60000,
+      "fid": 11.531067848205566
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0065000.pt",
+      "modele": "stylegan",
+      "pas": 65000,
+      "fid": 11.0068998336792
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0070000.pt",
+      "modele": "stylegan",
+      "pas": 70000,
+      "fid": 10.831586837768555
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0075000.pt",
+      "modele": "stylegan",
+      "pas": 75000,
+      "fid": 11.073565483093262
+    },
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0078125.pt",
+      "modele": "stylegan",
+      "pas": 78125,
+      "fid": 10.296136856079102
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0005000.pt",
+      "modele": "cgan",
+      "pas": 5000,
+      "fid": 145.20761108398438
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0010000.pt",
+      "modele": "cgan",
+      "pas": 10000,
+      "fid": 110.2653579711914
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0015000.pt",
+      "modele": "cgan",
+      "pas": 15000,
+      "fid": 67.2395248413086
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0020000.pt",
+      "modele": "cgan",
+      "pas": 20000,
+      "fid": 55.646663665771484
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0025000.pt",
+      "modele": "cgan",
+      "pas": 25000,
+      "fid": 41.41606521606445
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0026000.pt",
+      "modele": "cgan",
+      "pas": 26000,
+      "fid": 43.60829544067383
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0028000.pt",
+      "modele": "cgan",
+      "pas": 28000,
+      "fid": 48.05521011352539
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0030000.pt",
+      "modele": "cgan",
+      "pas": 30000,
+      "fid": 39.0479736328125
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0032000.pt",
+      "modele": "cgan",
+      "pas": 32000,
+      "fid": 42.082130432128906
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0034000.pt",
+      "modele": "cgan",
+      "pas": 34000,
+      "fid": 46.84933090209961
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0036000.pt",
+      "modele": "cgan",
+      "pas": 36000,
+      "fid": 43.43761444091797
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0038000.pt",
+      "modele": "cgan",
+      "pas": 38000,
+      "fid": 38.50704574584961
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0040000.pt",
+      "modele": "cgan",
+      "pas": 40000,
+      "fid": 41.919490814208984
+    },
+    {
+      "checkpoint": "checkpoints\\cgan\\baseline\\step_0041144.pt",
+      "modele": "cgan",
+      "pas": 41144,
+      "fid": 38.905677795410156
+    }
+  ]
+}

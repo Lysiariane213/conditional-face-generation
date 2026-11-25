@@ -1,0 +1,65 @@
+{
+  "configuration": {
+    "checkpoints": [
+      "checkpoints/stylegan/v1/step_0078125.pt"
+    ],
+    "cache_dir": "data/cache",
+    "split": "train",
+    "res": 128,
+    "batch_size": 128,
+    "num_fid": 50000,
+    "num_per_combo": 100,
+    "num_real": 0,
+    "truncation_psi": 1.0,
+    "accuracy_psi": 0.7,
+    "classifier": "checkpoints/classifier/attributes.pt",
+    "skip_fid": true,
+    "skip_accuracy": false,
+    "seed": 0,
+    "out": "results/eval_control_psi07.json"
+  },
+  "juge_sur_reel": {
+    "age": 0.49242857142857144,
+    "gender": 0.9435714285714286,
+    "race": 0.6745714285714286,
+    "exact": 0.33,
+    "total": 7000
+  },
+  "resultats": [
+    {
+      "checkpoint": "checkpoints\\stylegan\\v1\\step_0078125.pt",
+      "modele": "stylegan",
+      "pas": 78125,
+      "kimg": 2500.0,
+      "precision": {
+        "total": 7000,
+        "age": 0.45871428571428574,
+        "gender": 0.9344285714285714,
+        "race": 0.5695714285714286,
+        "exact": 0.24171428571428571,
+        "par_origine": {
+          "White": 0.398,
+          "Black": 0.674,
+          "Latino_Hispanic": 0.775,
+          "East Asian": 0.459,
+          "Southeast Asian": 0.729,
+          "Indian": 0.64,
+          "Middle Eastern": 0.312
+        },
+        "par_age": {
+          "0": 0.5685714285714286,
+          "1": 0.43214285714285716,
+          "2": 0.49357142857142855,
+          "3": 0.47214285714285714,
+          "4": 0.3271428571428571
+        },
+        "relatif": {
+          "age": 0.931534667827096,
+          "gender": 0.9903103709311127,
+          "race": 0.8443456162642948,
+          "exact": 0.7324675324675325
+        }
+      }
+    }
+  ]
+}
