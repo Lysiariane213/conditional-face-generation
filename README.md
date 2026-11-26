@@ -1,6 +1,6 @@
 # Conditional face generation on FairFace
 
-**Academic project by Maryem & Lysia.** Can a generator produce realistic faces *and* follow a requested combination of attributes? We compare a conditional GAN baseline with a pure-PyTorch implementation of conditional StyleGAN2-ADA. Both generate **128 × 128** images conditioned on five age bands, two gender labels and seven demographic group labels from FairFace.
+**Academic project developed in collaboration with my classmate Maryem.** Can a generator produce realistic faces *and* follow a requested combination of attributes? We compare a conditional GAN baseline with a pure-PyTorch implementation of conditional StyleGAN2-ADA. Both generate **128 × 128** images conditioned on five age bands, two gender labels and seven demographic group labels from FairFace.
 
 ![Synthetic age variations generated from the same latent seed](results/figures/controle_age.png)
 
